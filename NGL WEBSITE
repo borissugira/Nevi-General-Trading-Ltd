@@ -1,0 +1,2018 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nevi General Trading Ltd | Green Energy — Think Different</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Century Gothic', 'Avant Garde', 'sans-serif'],
+            display: ['Century Gothic', 'Avant Garde', 'sans-serif'],
+            mono: ['Consolas', 'monospace'],
+          },
+          colors: {
+            brand: {
+              forest: '#064E3B',
+              emerald: '#10B981',
+              mint: '#34D399',
+              light: '#A7F3D0',
+              dark: '#0F172A',
+              surface: '#F8FAFC'
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 40px -10px rgba(6, 78, 59, 0.08)',
+            'glow': '0 0 25px rgba(16, 185, 129, 0.25)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Century Gothic', 'Avant Garde', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Century Gothic', 'Avant Garde', sans-serif;
+    }
+    .hero-pattern {
+      background-color: #064E3B;
+      background-image: 
+        radial-gradient(at 85% 15%, rgba(16, 185, 129, 0.35) 0px, transparent 50%),
+        radial-gradient(at 15% 85%, rgba(52, 211, 153, 0.2) 0px, transparent 50%),
+        linear-gradient(135deg, #042f2e 0%, #064E3B 55%, #065f46 100%);
+    }
+    .grid-overlay {
+      background-size: 36px 36px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    }
+    .fade-in {
+      animation: fadeIn 0.3s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- TOP NAVIGATION & WORKSPACE ROLE SWITCHER -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between py-3 gap-3">
+        
+        <!-- Brand Identity -->
+        <div class="flex items-center gap-3 cursor-pointer" onclick="switchView('public')">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-600 to-teal-900 flex items-center justify-center text-white shadow-md">
+            <i data-lucide="leaf" class="w-5 h-5 text-emerald-300"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-heading font-extrabold text-slate-900 text-base sm:text-lg tracking-tight leading-none">
+                Nevi General Trading Ltd
+              </span>
+            </div>
+            <p class="text-[11px] font-semibold tracking-wider uppercase text-emerald-700 mt-0.5">
+              Green energy &bull; Think different
+            </p>
+          </div>
+        </div>
+
+        <!-- Role / Portal Switcher Pills -->
+        <nav class="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200/80 overflow-x-auto max-w-full" aria-label="Portal Switcher">
+          <button onclick="switchView('public')" id="nav-public" class="role-btn flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all whitespace-nowrap bg-white text-emerald-900 shadow-sm">
+            <i data-lucide="globe" class="w-4 h-4 text-emerald-600"></i>
+            <span>Public Showcase & Careers</span>
+          </button>
+          <button onclick="switchView('employee')" id="nav-employee" class="role-btn flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all whitespace-nowrap text-slate-600 hover:text-slate-900">
+            <i data-lucide="user-check" class="w-4 h-4 text-emerald-600"></i>
+            <span>Employee Portal</span>
+          </button>
+          <button onclick="switchView('employer')" id="nav-employer" class="role-btn flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all whitespace-nowrap text-slate-600 hover:text-slate-900">
+            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+            <span>Employer & HR Command</span>
+          </button>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="flex-grow">
+
+    <!-- =====================================================================
+         VIEW 1: PUBLIC CORPORATE SHOWCASE & CAREERS PORTAL
+    ====================================================================== -->
+    <section id="view-public" class="fade-in">
+      
+      <!-- Hero Banner -->
+      <div class="hero-pattern relative overflow-hidden text-white">
+        <div class="grid-overlay absolute inset-0 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide uppercase">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Sustainable Engineering & Smart Infrastructure
+              </div>
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
+                Green energy.<br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-teal-200 to-lime-200">
+                  Think different.
+                </span>
+              </h1>
+              <p class="text-emerald-100/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Nevi General Trading Ltd delivers precision <strong>technical plumbing solutions</strong>, industrial <strong>electrical &amp; automation engineering</strong>, and solar-powered <strong>smart irrigation systems</strong> built for sustainable growth.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <a href="#services-section" class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-emerald-950/40 flex items-center gap-2">
+                  <span>Explore Our Solutions</span>
+                  <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                </a>
+                <a href="#careers-section" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm transition-all flex items-center gap-2">
+                  <i data-lucide="briefcase" class="w-4 h-4 text-emerald-300"></i>
+                  <span>Jobs &amp; Internships</span>
+                </a>
+                <button onclick="switchView('employee')" class="px-5 py-3.5 rounded-xl bg-emerald-950/70 hover:bg-emerald-950 border border-emerald-500/30 text-emerald-200 font-semibold text-sm transition-all flex items-center gap-2">
+                  <i data-lucide="lock" class="w-4 h-4 text-emerald-400"></i>
+                  <span>Staff Login</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Hero Engineering Highlights Card -->
+            <div class="lg:col-span-5">
+              <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-7 space-y-5 shadow-2xl">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                  <div>
+                    <p class="text-xs uppercase tracking-wider text-emerald-300 font-semibold">Core Operational Pillars</p>
+                    <h3 class="text-lg font-bold text-white mt-0.5">Integrated Technical Excellence</h3>
+                  </div>
+                  <div class="w-10 h-10 rounded-xl bg-emerald-400/20 flex items-center justify-center text-emerald-300">
+                    <i data-lucide="cpu" class="w-5 h-5"></i>
+                  </div>
+                </div>
+                
+                <div class="space-y-3.5">
+                  <div class="flex items-start gap-3.5 p-3 rounded-xl bg-emerald-950/40 border border-white/10">
+                    <div class="p-2 rounded-lg bg-sky-500/20 text-sky-300 mt-0.5">
+                      <i data-lucide="droplets" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm text-white">Technical Plumbing &amp; Hydro-Systems</h4>
+                      <p class="text-xs text-emerald-100/75 mt-0.5">High-pressure PPR/HDPE piping, booster pump stations, water filtration &amp; greywater recycling.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3.5 p-3 rounded-xl bg-emerald-950/40 border border-white/10">
+                    <div class="p-2 rounded-lg bg-amber-500/20 text-amber-300 mt-0.5">
+                      <i data-lucide="zap" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm text-white">Electrical &amp; Industrial Automation</h4>
+                      <p class="text-xs text-emerald-100/75 mt-0.5">PLC control panels, SCADA telemetry, solar-hybrid power grids &amp; smart load balancing.</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3.5 p-3 rounded-xl bg-emerald-950/40 border border-white/10">
+                    <div class="p-2 rounded-lg bg-emerald-500/20 text-emerald-300 mt-0.5">
+                      <i data-lucide="sprout" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm text-white">Automated Smart Irrigation</h4>
+                      <p class="text-xs text-emerald-100/75 mt-0.5">Precision drip &amp; center-pivot networks driven by soil moisture sensors and solar pumping.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services & Solutions Showcase (Advertising What Nevi General Trading Serves) -->
+      <div id="services-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">
+              What We Serve &amp; Engineer
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">
+              Comprehensive Engineering &amp; Green Tech Solutions
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base max-w-2xl mt-2">
+              From commercial high-rise plumbing networks to fully automated solar-irrigated farms, explore our specialized divisions.
+            </p>
+          </div>
+
+          <!-- Service Filter Tabs -->
+          <div class="flex flex-wrap gap-2" id="service-tabs">
+            <button onclick="filterServices('all')" data-cat="all" class="service-tab px-4 py-2 rounded-xl text-xs font-bold bg-emerald-900 text-white shadow-sm transition-all">
+              All Solutions
+            </button>
+            <button onclick="filterServices('plumbing')" data-cat="plumbing" class="service-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-emerald-400 transition-all">
+              Technical Plumbing
+            </button>
+            <button onclick="filterServices('electrical')" data-cat="electrical" class="service-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-emerald-400 transition-all">
+              Electrical &amp; Automation
+            </button>
+            <button onclick="filterServices('irrigation')" data-cat="irrigation" class="service-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-emerald-400 transition-all">
+              Smart Irrigation
+            </button>
+            <button onclick="filterServices('water')" data-cat="water" class="service-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-emerald-400 transition-all">
+              Water Treatment &amp; Pumping
+            </button>
+            <button onclick="filterServices('pools')" data-cat="pools" class="service-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-emerald-400 transition-all">
+              Pools &amp; Jacuzzis
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Service Cards Grid -->
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Client Project Proposal Form -->
+      <section id="project-proposal" class="bg-emerald-50 border-y border-emerald-100 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-5 gap-10 items-start">
+          <div class="lg:col-span-2">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-emerald-200 text-emerald-800 text-xs font-bold uppercase tracking-wider">
+              <i data-lucide="message-square-text" class="w-4 h-4"></i>
+              Client project proposals
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-4">
+              Let’s build a smarter water solution.
+            </h2>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Tell us what you’re planning. Our team will review your project requirements and follow up to discuss a tailored proposal.
+            </p>
+            <div class="mt-6 space-y-3 text-sm text-slate-700">
+              <p class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-700"></i> Wastewater treatment and water reuse</p>
+              <p class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-700"></i> Pools, Jacuzzis, and drinking-water production</p>
+              <p class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-700"></i> Automated pumping lines and stations</p>
+            </div>
+          </div>
+
+          <form onsubmit="submitProjectProposal(event)" class="lg:col-span-3 bg-white rounded-2xl border border-emerald-100 p-5 sm:p-7 shadow-soft grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="proposal-name" class="block text-xs font-bold text-slate-700 mb-1">Your name</label>
+              <input id="proposal-name" type="text" required autocomplete="name" placeholder="Full name" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+            <div>
+              <label for="proposal-company" class="block text-xs font-bold text-slate-700 mb-1">Company / organization <span class="font-normal text-slate-400">(optional)</span></label>
+              <input id="proposal-company" type="text" autocomplete="organization" placeholder="Organization name" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+            <div>
+              <label for="proposal-email" class="block text-xs font-bold text-slate-700 mb-1">Email address</label>
+              <input id="proposal-email" type="email" required autocomplete="email" placeholder="you@example.com" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+            <div>
+              <label for="proposal-phone" class="block text-xs font-bold text-slate-700 mb-1">Phone number</label>
+              <input id="proposal-phone" type="tel" required autocomplete="tel" placeholder="+250 ..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+            <div>
+              <label for="proposal-location" class="block text-xs font-bold text-slate-700 mb-1">Project location</label>
+              <input id="proposal-location" type="text" required autocomplete="address-level2" placeholder="District, city, or site" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+            <div>
+              <label for="proposal-service" class="block text-xs font-bold text-slate-700 mb-1">Service of interest</label>
+              <select id="proposal-service" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                <option value="">Choose a service</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="proposal-details" class="block text-xs font-bold text-slate-700 mb-1">Project requirements</label>
+              <textarea id="proposal-details" rows="4" required placeholder="Describe the work, capacity, or outcome you have in mind..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+            </div>
+            <div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p class="text-xs text-slate-500">Your proposal will be shared with the Nevi project team.</p>
+              <button type="submit" class="px-5 py-3 rounded-xl bg-emerald-800 hover:bg-emerald-700 text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                <span>Send project proposal</span>
+                <i data-lucide="send" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Live Careers & Internships Board -->
+      <div id="careers-section" class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold uppercase tracking-wider">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                Join Nevi General Trading Ltd
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold mt-3">
+                Open Jobs &amp; Technical Internships
+              </h2>
+              <p class="text-slate-300 text-sm sm:text-base max-w-2xl mt-2">
+                Build your career in green energy, industrial automation, and modern hydraulic engineering. Apply directly online—your application goes straight to our HR Command Center.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 text-xs text-emerald-300 bg-emerald-950/80 border border-emerald-800 px-4 py-2.5 rounded-xl">
+              <i data-lucide="radio" class="w-4 h-4 animate-pulse"></i>
+              <span>Live Recruitment Pipeline Active</span>
+            </div>
+          </div>
+
+          <div id="public-jobs-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Populated dynamically from state.jobs -->
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================================
+         VIEW 2: EMPLOYEE SELF-SERVICE PORTAL
+    ====================================================================== -->
+    <section id="view-employee" class="hidden fade-in max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      
+      <!-- Employee Top Bar & Active Worker Selector -->
+      <div class="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-soft mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <div id="emp-avatar" class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-700 to-teal-900 text-white flex items-center justify-center font-heading font-extrabold text-xl shadow-md shrink-0">
+            JM
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 id="emp-header-name" class="text-xl sm:text-2xl font-extrabold text-slate-900">Jean-Paul Mugisha</h1>
+              <span id="emp-header-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">
+                Active Staff
+              </span>
+            </div>
+            <p id="emp-header-role" class="text-sm text-slate-600 mt-0.5">Senior Automation &amp; Irrigation Technician &bull; Automation Dept</p>
+          </div>
+        </div>
+
+        <!-- Switch Active Employee Account (for testing newly enrolled workers too!) -->
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 bg-slate-50 p-2.5 rounded-xl border border-slate-200">
+          <label for="employee-switcher" class="text-xs font-bold text-slate-500 uppercase tracking-wider px-1">
+            Viewing Profile:
+          </label>
+          <select id="employee-switcher" onchange="selectActiveEmployee(this.value)" class="bg-white border border-slate-300 text-slate-800 text-xs sm:text-sm font-semibold rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+            <!-- Populated dynamically -->
+          </select>
+        </div>
+      </div>
+
+      <!-- Main Employee Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        
+        <!-- LEFT COLUMN (7 cols): Salary Account Verification, Contact & Address Editor + Assigned Tasks -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <!-- CRITICAL MODULE: Salary Account Verification & Personal Contact/Address Card -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-soft overflow-hidden">
+            <div class="bg-gradient-to-r from-emerald-950 to-emerald-900 px-6 py-4 flex flex-wrap items-center justify-between gap-3 text-white">
+              <div class="flex items-center gap-2.5">
+                <i data-lucide="wallet" class="w-5 h-5 text-emerald-300"></i>
+                <div>
+                  <h2 class="font-bold text-base">Salary Payroll Account &amp; Contact Details</h2>
+                  <p class="text-xs text-emerald-200/80">Verify that your salary bank/mobile money account, phone &amp; address are accurately written.</p>
+                </div>
+              </div>
+              <span id="salary-status-pill" class="px-3 py-1 rounded-full text-xs font-bold bg-amber-400/20 text-amber-200 border border-amber-300/30">
+                Needs Verification
+              </span>
+            </div>
+
+            <div class="p-6">
+              <!-- Read-Only Inspection View -->
+              <div id="emp-details-view" class="space-y-5">
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-800 flex items-center gap-1.5">
+                      <i data-lucide="landmark" class="w-4 h-4"></i>
+                      Salary Disbursement Account
+                    </span>
+                    <span class="text-[11px] font-medium text-slate-500">Monthly Payroll Target</span>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div>
+                      <p class="text-xs text-slate-500">Bank / Provider</p>
+                      <p id="view-bank-name" class="font-bold text-sm text-slate-900 mt-0.5">Bank of Kigali (BK)</p>
+                    </div>
+                    <div>
+                      <p class="text-xs text-slate-500">Account Number</p>
+                      <p id="view-account-number" class="font-mono font-bold text-sm text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 inline-block mt-0.5">00040-0692841-19</p>
+                    </div>
+                    <div>
+                      <p class="text-xs text-slate-500">Account Holder Name</p>
+                      <p id="view-account-holder" class="font-bold text-sm text-slate-900 mt-0.5">Jean-Paul Mugisha</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                    <p class="text-xs text-slate-500 flex items-center gap-1.5">
+                      <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-600"></i>
+                      Contact Phone Number
+                    </p>
+                    <p id="view-phone" class="font-bold text-sm text-slate-900 mt-1">+250 788 412 908</p>
+                  </div>
+                  <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                    <p class="text-xs text-slate-500 flex items-center gap-1.5">
+                      <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-600"></i>
+                      Residential Address
+                    </p>
+                    <p id="view-address" class="font-bold text-sm text-slate-900 mt-1">Runda Sector, Kamonyi District</p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+                  <button onclick="toggleEditEmployeeForm(true)" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs sm:text-sm transition-all flex items-center gap-2">
+                    <i data-lucide="pencil" class="w-4 h-4 text-slate-600"></i>
+                    <span>Edit Account / Contact / Address</span>
+                  </button>
+                  <button id="btn-verify-salary" onclick="verifySalaryAccount()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-all shadow-sm flex items-center gap-2">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                    <span>Confirm Salary Account is Accurate</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive Edit Form (Hidden until Edit clicked) -->
+              <form id="emp-details-form" onsubmit="saveEmployeeDetails(event)" class="hidden space-y-4">
+                <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs flex items-start gap-2.5">
+                  <i data-lucide="alert-circle" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+                  <span>Please double-check every digit of your Bank or Mobile Money salary account number before saving to prevent payroll delays.</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Bank / Mobile Money Provider</label>
+                    <input type="text" id="edit-bank-name" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="e.g. Bank of Kigali / MTN MoMo" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Salary Account Number</label>
+                    <input type="text" id="edit-account-number" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Enter exact account number" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Account Holder Legal Name</label>
+                    <input type="text" id="edit-account-holder" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Contact Phone Number</label>
+                    <input type="tel" id="edit-phone" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Residential Address</label>
+                    <input type="text" id="edit-address" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                  </div>
+                </div>
+
+                <div class="flex items-center justify-end gap-2.5 pt-2">
+                  <button type="button" onclick="toggleEditEmployeeForm(false)" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold text-xs sm:text-sm hover:bg-slate-50">
+                    Cancel
+                  </button>
+                  <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow-sm flex items-center gap-2">
+                    <i data-lucide="save" class="w-4 h-4"></i>
+                    <span>Save &amp; Verify Details</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Assigned Technical Tasks -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-soft">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center">
+                  <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h2 class="font-bold text-base text-slate-900">My Assigned Site &amp; Engineering Tasks</h2>
+                  <p class="text-xs text-slate-500">Click status badges to update progress in real time</p>
+                </div>
+              </div>
+              <span id="emp-task-count" class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">0 Tasks</span>
+            </div>
+
+            <div id="emp-tasks-list" class="space-y-3">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN (5 cols): Request Permissions + Company Announcements -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Request Permission / Leave Card -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-soft">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center">
+                <i data-lucide="calendar-clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-base text-slate-900">Request Permission / Leave</h2>
+                <p class="text-xs text-slate-500">Submit field exit, medical, or annual leave permissions</p>
+              </div>
+            </div>
+
+            <form onsubmit="submitPermissionRequest(event)" class="space-y-3.5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Permission Type</label>
+                  <select id="perm-type" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    <option value="Site Field Permission">Site Field Permission</option>
+                    <option value="Medical / Sick Leave">Medical / Sick Leave</option>
+                    <option value="Annual Leave">Annual Leave</option>
+                    <option value="Personal Errand">Personal Errand (Half-Day)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Date / Duration</label>
+                  <input type="text" id="perm-dates" required placeholder="e.g. Dec 15 - Dec 16, 2026" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Reason &amp; Handover Note</label>
+                <textarea id="perm-reason" rows="2" required placeholder="Briefly state reason and colleague covering your site..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+              </div>
+              <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Submit Permission Request</span>
+              </button>
+            </form>
+
+            <!-- Employee's Permission History -->
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">My Permission Requests</h3>
+              <div id="emp-permissions-list" class="space-y-2.5 max-h-56 overflow-y-auto pr-1">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Company Announcements Feed -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-soft">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center">
+                  <i data-lucide="megaphone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h2 class="font-bold text-base text-slate-900">Company Announcements</h2>
+                  <p class="text-xs text-slate-500">Official notices from Management &amp; HR</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="emp-announcements-list" class="space-y-3 max-h-80 overflow-y-auto pr-1">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================================
+         VIEW 3: EMPLOYER & HR COMMAND CENTER
+    ====================================================================== -->
+    <section id="view-employer" class="hidden fade-in max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      
+      <!-- Employer Command Header & KPI Metrics -->
+      <div class="bg-slate-900 text-white rounded-2xl p-6 mb-6 shadow-lg">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-2">
+              <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+              Nevi General Trading Ltd &bull; Executive &amp; HR Operations
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold">Employer &amp; Operations Command Center</h1>
+            <p class="text-slate-300 text-sm mt-1">Dispatch announcements, assign field tasks, publish careers, enroll/reject candidates, and review payroll &amp; permissions.</p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 shrink-0">
+            <div class="bg-white/10 border border-white/10 rounded-xl p-3.5">
+              <p class="text-xs text-slate-300">Active Staff</p>
+              <p id="stat-employees" class="text-2xl font-extrabold text-emerald-400 mt-0.5">0</p>
+            </div>
+            <div class="bg-white/10 border border-white/10 rounded-xl p-3.5">
+              <p class="text-xs text-slate-300">Payroll Verified</p>
+              <p id="stat-verified" class="text-2xl font-extrabold text-sky-400 mt-0.5">0/0</p>
+            </div>
+            <div class="bg-white/10 border border-white/10 rounded-xl p-3.5">
+              <p class="text-xs text-slate-300">Applicants</p>
+              <p id="stat-applicants" class="text-2xl font-extrabold text-amber-400 mt-0.5">0</p>
+            </div>
+            <div class="bg-white/10 border border-white/10 rounded-xl p-3.5">
+              <p class="text-xs text-slate-300">Open Roles</p>
+              <p id="stat-jobs" class="text-2xl font-extrabold text-purple-300 mt-0.5">0</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ROW 1: Action Publishers (Send Announcement, Assign Task, Publish Job/Internship) -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        
+        <!-- 1. Send Company Announcement -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
+                <i data-lucide="megaphone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-base text-slate-900">Send Announcement</h2>
+                <p class="text-xs text-slate-500">Broadcasts immediately to all workers</p>
+              </div>
+            </div>
+
+            <form onsubmit="publishAnnouncement(event)" class="space-y-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Announcement Title</label>
+                <input type="text" id="ann-title" required placeholder="e.g. Monthly Payroll Verification Reminder" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Category</label>
+                <select id="ann-category" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                  <option value="Operations">Operations &amp; Field Safety</option>
+                  <option value="HR & Payroll">HR &amp; Payroll</option>
+                  <option value="Urgent">Urgent Notice</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Message Body</label>
+                <textarea id="ann-message" rows="3" required placeholder="Write clear instructions for Nevi staff..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+              </div>
+              <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Broadcast Announcement</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- 2. Assign Task to Worker -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                <i data-lucide="hard-hat" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-base text-slate-900">Assign Technical Task</h2>
+                <p class="text-xs text-slate-500">Dispatch plumbing, electrical, or irrigation work</p>
+              </div>
+            </div>
+
+            <form onsubmit="assignNewTask(event)" class="space-y-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Assign To Employee</label>
+                <select id="task-assignee" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Task Title</label>
+                <input type="text" id="task-title" required placeholder="e.g. Install Solar Drip Controller & Soil Sensors" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Project Site</label>
+                  <input type="text" id="task-site" required placeholder="e.g. Bugesera Farm" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Due Date</label>
+                  <input type="date" id="task-due" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Priority Level</label>
+                <select id="task-priority" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                  <option value="High">High Priority</option>
+                  <option value="Medium" selected>Medium Priority</option>
+                  <option value="Routine">Routine</option>
+                </select>
+              </div>
+              <button type="submit" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                <i data-lucide="plus-circle" class="w-4 h-4 text-emerald-400"></i>
+                <span>Assign Task to Worker</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- 3. Publish Job or Internship Opening -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-soft flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center">
+                <i data-lucide="briefcase" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-base text-slate-900">Publish Job / Internship</h2>
+                <p class="text-xs text-slate-500">Posts directly to Public Careers Board</p>
+              </div>
+            </div>
+
+            <form onsubmit="publishJobOpening(event)" class="space-y-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Role / Position Title</label>
+                <input type="text" id="job-title" required placeholder="e.g. Junior PLC & Solar Automation Technician" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Opportunity Type</label>
+                  <select id="job-type" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    <option value="Full-Time Job">Full-Time Job</option>
+                    <option value="Technical Internship">Technical Internship</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Department</label>
+                  <select id="job-dept" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    <option value="Technical Plumbing">Technical Plumbing</option>
+                    <option value="Electrical & Automation">Electrical &amp; Automation</option>
+                    <option value="Smart Irrigation">Smart Irrigation</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Location &amp; Brief Requirements</label>
+                <textarea id="job-desc" rows="2" required placeholder="Kigali / Kamonyi — State key technical skills..." class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+              </div>
+              <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                <i data-lucide="globe" class="w-4 h-4"></i>
+                <span>Publish to Public Careers</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ROW 2: Applicant Enrollment & Rejection Pipeline -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-soft mb-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-800 flex items-center justify-center">
+              <i data-lucide="user-plus" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-bold text-lg text-slate-900">Recruitment Pipeline: Enroll Workers or Reject Applications</h2>
+              <p class="text-xs text-slate-500">Enrolling a candidate automatically onboard them into the Active Employee Directory &amp; Employee Portal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500 bg-slate-50">
+                <th class="py-3 px-4 rounded-tl-xl">Candidate</th>
+                <th class="py-3 px-4">Applied Role &amp; Type</th>
+                <th class="py-3 px-4">Contact &amp; Address</th>
+                <th class="py-3 px-4">Technical Background</th>
+                <th class="py-3 px-4">Status</th>
+                <th class="py-3 px-4 text-right rounded-tr-xl">HR Decision</th>
+              </tr>
+            </thead>
+            <tbody id="admin-applicants-table" class="divide-y divide-slate-100 text-sm">
+              <!-- Populated dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Client Project Proposals -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-soft mb-8">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center">
+            <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h2 class="font-bold text-lg text-slate-900">Client Project Proposals</h2>
+            <p class="text-xs text-slate-500">Review service requests submitted from the public website</p>
+          </div>
+        </div>
+        <div id="admin-project-proposals" class="grid grid-cols-1 lg:grid-cols-2 gap-3">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- ROW 3: Employee Payroll Verification Roster & Permission Approvals -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        
+        <!-- Employee Directory & Salary Account Verification Status (7 Cols) -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 shadow-soft">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-base text-slate-900">Staff Roster &amp; Salary Account Audit</h2>
+                <p class="text-xs text-slate-500">Live status of employee bank/MoMo accounts, phones &amp; addresses</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500 bg-slate-50">
+                  <th class="py-2.5 px-3">Employee</th>
+                  <th class="py-2.5 px-3">Salary Account</th>
+                  <th class="py-2.5 px-3">Contact &amp; Address</th>
+                  <th class="py-2.5 px-3">Audit</th>
+                </tr>
+              </thead>
+              <tbody id="admin-employees-table" class="divide-y divide-slate-100 text-xs sm:text-sm">
+                <!-- Populated dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Employee Permission Requests Approval Queue (5 Cols) -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 shadow-soft">
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center">
+              <i data-lucide="file-check-2" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-bold text-base text-slate-900">Permission &amp; Leave Approvals</h2>
+              <p class="text-xs text-slate-500">Approve or decline staff field &amp; leave requests</p>
+            </div>
+          </div>
+
+          <div id="admin-permissions-list" class="space-y-3 max-h-96 overflow-y-auto pr-1">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="flex items-center gap-2.5 text-white font-heading font-extrabold text-lg">
+            <i data-lucide="leaf" class="w-5 h-5 text-emerald-400"></i>
+            <span>Nevi General Trading Ltd</span>
+          </div>
+          <p class="text-xs text-emerald-400 font-semibold uppercase tracking-wider mt-1">
+            Green energy &mdash; Think different
+          </p>
+          <p class="text-xs text-slate-400 mt-2 max-w-md">
+            Specialists in Technical Plumbing Solutions, Industrial Electrical &amp; Automation Engineering, and Solar-Powered Smart Irrigation Infrastructure.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-xs">
+          <div>
+            <p class="font-bold text-white uppercase tracking-wider mb-1.5">Divisions</p>
+            <ul class="space-y-1">
+              <li>Industrial &amp; Commercial Plumbing</li>
+              <li>PLC &amp; Solar Electrical Automation</li>
+              <li>Automated Agricultural Irrigation</li>
+            </ul>
+          </div>
+          <div>
+            <p class="font-bold text-white uppercase tracking-wider mb-1.5">Organization Portals</p>
+            <ul class="space-y-1">
+              <li><button onclick="switchView('public')" class="hover:text-emerald-400 transition-colors">Services &amp; Careers</button></li>
+              <li><button onclick="switchView('employee')" class="hover:text-emerald-400 transition-colors">Employee Payroll &amp; Tasks</button></li>
+              <li><button onclick="switchView('employer')" class="hover:text-emerald-400 transition-colors">Employer HR Command</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-slate-800/80 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+        <p>&copy; 2026 Nevi General Trading Ltd. All rights reserved.</p>
+        <p>Engineered for Sustainable Infrastructure &amp; Smart Workforce Operations.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PUBLIC CANDIDATE APPLICATION MODAL
+  ====================================================================== -->
+  <div id="apply-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200 fade-in">
+      <div class="bg-emerald-950 text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <span id="modal-job-type" class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">Full-Time Job</span>
+          <h3 id="modal-job-title" class="font-bold text-lg leading-tight mt-0.5">Apply for Position</h3>
+        </div>
+        <button onclick="closeApplyModal()" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form onsubmit="submitJobApplication(event)" class="p-6 space-y-4">
+        <input type="hidden" id="apply-job-id" />
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Full Legal Name</label>
+            <input type="text" id="apply-name" required placeholder="e.g. Aline Uwase" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Phone Number</label>
+            <input type="tel" id="apply-phone" required placeholder="+250 788 000 000" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Email Address</label>
+            <input type="email" id="apply-email" required placeholder="candidate@email.com" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Residential Address</label>
+            <input type="text" id="apply-address" required placeholder="e.g. Kicukiro, Kigali" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Technical Experience &amp; Qualifications</label>
+          <textarea id="apply-notes" rows="3" required placeholder="Describe your background in plumbing, electrical wiring, PLC automation, or irrigation..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+        </div>
+
+        <div class="flex items-center justify-end gap-2.5 pt-2 border-t border-slate-100">
+          <button type="button" onclick="closeApplyModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold text-xs sm:text-sm hover:bg-slate-50">
+            Cancel
+          </button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow-sm flex items-center gap-2">
+            <i data-lucide="check" class="w-4 h-4"></i>
+            <span>Submit Application</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- =====================================================================
+       APPLICATION LOGIC & CENTRALIZED STATE MANAGEMENT
+  ====================================================================== -->
+  <script>
+    // Centralized Application State with Realistic Pre-Populated Data
+    const state = {
+      currentView: 'public',
+      selectedEmployeeId: 'EMP-101',
+
+      // Services offered by Nevi General Trading Ltd
+      services: [
+        {
+          id: 'srv-1',
+          category: 'plumbing',
+          badge: 'Technical Plumbing',
+          icon: 'droplets',
+          accent: 'sky',
+          title: 'Industrial & Commercial Plumbing Networks',
+          description: 'Precision installation of high-pressure PPR, HDPE, and galvanized piping systems, variable-speed booster pumps, and commercial water treatment plants.',
+          highlights: ['Hydro-pressure testing & leak diagnostics', 'Solar water heating & greywater recycling', 'Industrial drainage & sanitary engineering']
+        },
+        {
+          id: 'srv-2',
+          category: 'electrical',
+          badge: 'Electrical & Automation',
+          icon: 'zap',
+          accent: 'amber',
+          title: 'Industrial Automation & Control Panels',
+          description: 'Custom PLC programming, motor control centers (MCC), SCADA remote monitoring, and automated power factor correction for factories and commercial complexes.',
+          highlights: ['Custom PLC & VFD panel assembly', 'Smart metering & energy audits', 'Automated generator & grid transfer switches']
+        },
+        {
+          id: 'srv-3',
+          category: 'irrigation',
+          badge: 'Smart Irrigation',
+          icon: 'sprout',
+          accent: 'emerald',
+          title: 'Solar-Powered Smart Agricultural Irrigation',
+          description: 'End-to-end automated drip, sprinkler, and center-pivot irrigation systems powered by off-grid solar pumping and real-time soil moisture telemetry.',
+          highlights: ['Automated solenoid valve scheduling', 'Solar borehole & surface water pumping', 'Mobile telemetry & fertigation control']
+        },
+        {
+          id: 'srv-4',
+          category: 'electrical',
+          badge: 'Green Energy Integration',
+          icon: 'sun',
+          accent: 'emerald',
+          title: 'Hybrid Solar PV & Microgrid Systems',
+          description: 'Clean, uninterrupted renewable power infrastructure engineered to cut diesel dependency and power industrial machinery sustainably.',
+          highlights: ['Commercial rooftop & ground-mount solar', 'Lithium iron phosphate (LiFePO4) storage', 'Zero-downtime hybrid inverter systems']
+        },
+        {
+          id: 'srv-5',
+          category: 'plumbing',
+          badge: 'Water Infrastructure',
+          icon: 'waves',
+          accent: 'sky',
+          title: 'Automated Rainwater Harvesting & Filtration',
+          description: 'Smart cistern level automation, UV/RO purification plants, and pressurized distribution for eco-conscious buildings and agro-processors.',
+          highlights: ['Ultrasonic tank level automation', 'Multi-stage reverse osmosis filtration', 'Zero-waste water circulation loops']
+        },
+        {
+          id: 'srv-6',
+          category: 'irrigation',
+          badge: 'Precision Agro-Tech',
+          icon: 'sliders',
+          accent: 'teal',
+          title: 'Greenhouse Climate & Mist Automation',
+          description: 'Automated micro-misting, humidity sensors, and nutrient dosing systems tailored for high-yield horticulture and export greenhouses.',
+          highlights: ['Automated EC/pH fertigation dosing', 'Weather-station evapotranspiration sync', 'Low-pressure precision drip emitters']
+        },
+        {
+          id: 'srv-7',
+          category: 'water',
+          badge: 'Wastewater & Reuse',
+          icon: 'recycle',
+          accent: 'teal',
+          title: 'Automated Wastewater Treatment Projects',
+          description: 'Engineered wastewater treatment and reuse systems for residential, commercial, and industrial sites, with automated monitoring and process control.',
+          highlights: ['Wastewater treatment plant design and installation', 'Automated level, flow, and process monitoring', 'Treated-water reuse and distribution']
+        },
+        {
+          id: 'srv-8',
+          category: 'pools',
+          badge: 'Pools & Wellness',
+          icon: 'waves',
+          accent: 'sky',
+          title: 'Swimming Pools & Jacuzzis',
+          description: 'Complete swimming pool and Jacuzzi solutions, from hydraulic design and circulation to filtration, water treatment, and automated controls.',
+          highlights: ['Pool and Jacuzzi plumbing and circulation', 'Filtration, disinfection, and water balancing', 'Pumping, heating, and control automation']
+        },
+        {
+          id: 'srv-9',
+          category: 'water',
+          badge: 'Drinking Water',
+          icon: 'droplets',
+          accent: 'emerald',
+          title: 'Pure Drinking Water Treatment & Production',
+          description: 'Water purification and production systems designed to deliver safe drinking water, with treatment stages matched to the source and required capacity.',
+          highlights: ['Multi-stage filtration and reverse osmosis', 'UV disinfection and water-quality monitoring', 'Automated treatment and production lines']
+        },
+        {
+          id: 'srv-10',
+          category: 'water',
+          badge: 'Pumping Infrastructure',
+          icon: 'workflow',
+          accent: 'amber',
+          title: 'Automated Water Pumping Lines & Stations',
+          description: 'Integrated pumping lines and stations engineered for dependable water movement, efficient operation, and centralized automation.',
+          highlights: ['Pump station and pipeline installation', 'PLC, VFD, and level-control automation', 'Remote monitoring, protection, and alarms']
+        }
+      ],
+
+      // Employees Roster (with Salary Account details, Phone, Address & Verification status)
+      employees: [
+        {
+          id: 'EMP-101',
+          name: 'Jean-Paul Mugisha',
+          role: 'Senior Automation & Irrigation Technician',
+          department: 'Electrical & Automation',
+          phone: '+250 788 412 908',
+          address: 'Runda Sector, Kamonyi District',
+          bankName: 'Bank of Kigali (BK)',
+          accountNumber: '00040-0692841-19',
+          accountHolder: 'Jean-Paul Mugisha',
+          salaryVerified: false
+        },
+        {
+          id: 'EMP-102',
+          name: 'Claudine Uwimana',
+          role: 'Lead Technical Plumbing Engineer',
+          department: 'Technical Plumbing',
+          phone: '+250 783 905 321',
+          address: 'Kacyiru, Gasabo, Kigali',
+          bankName: 'I&M Bank Rwanda',
+          accountNumber: '20094812004',
+          accountHolder: 'Claudine Uwimana',
+          salaryVerified: true
+        },
+        {
+          id: 'EMP-103',
+          name: 'Eric Ndayisaba',
+          role: 'Smart Irrigation Field Specialist',
+          department: 'Smart Irrigation',
+          phone: '+250 789 224 710',
+          address: 'Nyamata, Bugesera District',
+          bankName: 'MTN MoMo Payroll',
+          accountNumber: '0789224710',
+          accountHolder: 'Eric Ndayisaba',
+          salaryVerified: true
+        }
+      ],
+
+      // Tasks Assigned by Employers to Workers
+      tasks: [
+        {
+          id: 'TSK-01',
+          employeeId: 'EMP-101',
+          title: 'Commission 3-Phase Solar Pump VFD & Soil Telemetry',
+          site: 'Kamonyi Agro-Hub Cooperative',
+          dueDate: '2026-12-18',
+          priority: 'High',
+          status: 'In Progress'
+        },
+        {
+          id: 'TSK-02',
+          employeeId: 'EMP-101',
+          title: 'Calibrate Automated Drip Solenoid Valves (Zone A & B)',
+          site: 'Rwamagana Greenhouse Estate',
+          dueDate: '2026-12-21',
+          priority: 'Medium',
+          status: 'Pending'
+        },
+        {
+          id: 'TSK-03',
+          employeeId: 'EMP-102',
+          title: 'Pressure Test 4-Inch HDPE Mainline & Booster Manifold',
+          site: 'Kigali Green Innovation Park',
+          dueDate: '2026-12-16',
+          priority: 'High',
+          status: 'Completed'
+        },
+        {
+          id: 'TSK-04',
+          employeeId: 'EMP-103',
+          title: 'Install Automated Sprinkler Grid & Rain Sensor Cutoff',
+          site: 'Bugesera Horticulture Farm',
+          dueDate: '2026-12-19',
+          priority: 'Medium',
+          status: 'Pending'
+        }
+      ],
+
+      // Employee Permission & Leave Requests
+      permissions: [
+        {
+          id: 'PRM-01',
+          employeeId: 'EMP-101',
+          employeeName: 'Jean-Paul Mugisha',
+          type: 'Site Field Permission',
+          dates: 'Dec 14, 2026 (1:00 PM - 5:00 PM)',
+          reason: 'Inspecting solar inverter delivery at Kamonyi warehouse; Claudine covering urgent calls.',
+          status: 'Pending'
+        },
+        {
+          id: 'PRM-02',
+          employeeId: 'EMP-102',
+          employeeName: 'Claudine Uwimana',
+          type: 'Annual Leave',
+          dates: 'Dec 22 - Dec 24, 2026',
+          reason: 'End-of-year family travel after completing Kigali Park hydro-testing.',
+          status: 'Approved'
+        }
+      ],
+
+      // Company Announcements
+      announcements: [
+        {
+          id: 'ANN-01',
+          title: 'Mandatory Salary Bank / MoMo Account Verification',
+          category: 'HR & Payroll',
+          date: 'Dec 11, 2026',
+          message: 'All technicians and engineers must inspect their salary account number, contact phone, and residential address in the Employee Portal before December 18th to ensure seamless December payroll disbursement.'
+        },
+        {
+          id: 'ANN-02',
+          title: 'New Smart Irrigation & Solar Hybrid Fleet Deployment',
+          category: 'Operations',
+          date: 'Dec 09, 2026',
+          message: 'Nevi General Trading Ltd has commissioned two new mobile PLC & hydraulic testing vans. Please log equipment checkouts with the Operations Desk.'
+        }
+      ],
+
+      // Published Jobs & Internships (Public Careers Board)
+      jobs: [
+        {
+          id: 'JOB-01',
+          title: 'Industrial Automation & PLC Technician',
+          type: 'Full-Time Job',
+          department: 'Electrical & Automation',
+          location: 'Kigali & Kamonyi Sites',
+          description: 'Design, wire, and troubleshoot PLC control panels, VFD solar pump controllers, and automated irrigation telemetry systems.'
+        },
+        {
+          id: 'JOB-02',
+          title: 'Technical Plumbing & Pipefitting Specialist',
+          type: 'Full-Time Job',
+          department: 'Technical Plumbing',
+          location: 'Kigali Metropolitan',
+          description: 'Execute commercial PPR/HDPE fusion piping, booster pump installations, and high-efficiency water filtration systems.'
+        },
+        {
+          id: 'JOB-03',
+          title: 'Green Energy & Smart Irrigation Intern',
+          type: 'Technical Internship',
+          department: 'Smart Irrigation',
+          location: 'Kamonyi & Bugesera Field Sites',
+          description: '6-month paid hands-on engineering internship assisting senior teams with drip irrigation layouts, solar sizing, and CAD schematics.'
+        }
+      ],
+
+      // Applicants Pipeline (Managed by Employer: Enroll Worker or Reject)
+      applicants: [
+        {
+          id: 'APP-01',
+          jobId: 'JOB-01',
+          jobTitle: 'Industrial Automation & PLC Technician',
+          roleType: 'Full-Time Job',
+          department: 'Electrical & Automation',
+          name: 'Patrick Habimana',
+          email: 'patrick.habimana@example.com',
+          phone: '+250 785 619 402',
+          address: 'Remera, Kigali',
+          notes: '3 years experience wiring Siemens & Schneider PLC panels and solar hybrid inverters.',
+          status: 'Pending'
+        },
+        {
+          id: 'APP-02',
+          jobId: 'JOB-03',
+          jobTitle: 'Green Energy & Smart Irrigation Intern',
+          roleType: 'Technical Internship',
+          department: 'Smart Irrigation',
+          name: 'Diane Mukamana',
+          email: 'diane.mukamana@example.com',
+          phone: '+250 782 310 884',
+          address: 'Ruyenzi, Kamonyi',
+          notes: 'BSc Water & Environmental Engineering graduate passionate about solar drip irrigation.',
+          status: 'Pending'
+        }
+      ],
+
+      // Client service and project proposals
+      projectProposals: []
+    };
+
+    // =========================================================================
+    // NAVIGATION & VIEW SWITCHING
+    // =========================================================================
+    function switchView(viewName) {
+      state.currentView = viewName;
+      
+      ['public', 'employee', 'employer'].forEach(v => {
+        const el = document.getElementById(`view-${v}`);
+        const btn = document.getElementById(`nav-${v}`);
+        if (v === viewName) {
+          el.classList.remove('hidden');
+          btn.classList.add('bg-white', 'text-emerald-900', 'shadow-sm');
+          btn.classList.remove('text-slate-600');
+        } else {
+          el.classList.add('hidden');
+          btn.classList.remove('bg-white', 'text-emerald-900', 'shadow-sm');
+          btn.classList.add('text-slate-600');
+        }
+      });
+
+      renderAll();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // TOAST NOTIFICATION SYSTEM
+    // =========================================================================
+    function showToast(title, message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      
+      const colors = {
+        success: 'bg-emerald-950 border-emerald-500/40 text-white',
+        info: 'bg-slate-900 border-sky-400/40 text-white',
+        warning: 'bg-amber-950 border-amber-400/40 text-white'
+      };
+      const iconName = type === 'success' ? 'check-circle-2' : (type === 'warning' ? 'alert-triangle' : 'info');
+      const iconColor = type === 'success' ? 'text-emerald-400' : (type === 'warning' ? 'text-amber-400' : 'text-sky-400');
+
+      toast.className = `pointer-events-auto rounded-xl border p-4 shadow-xl flex items-start gap-3 transition-all duration-300 fade-in ${colors[type] || colors.success}`;
+      toast.innerHTML = `
+        <i data-lucide="${iconName}" class="w-5 h-5 ${iconColor} shrink-0 mt-0.5"></i>
+        <div class="flex-1">
+          <p class="text-xs font-bold">${title}</p>
+          <p class="text-xs text-slate-300 mt-0.5 leading-relaxed">${message}</p>
+        </div>
+      `;
+
+      container.appendChild(toast);
+      lucide.createIcons();
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 4200);
+    }
+
+    // =========================================================================
+    // PUBLIC SHOWCASE: SERVICES & CAREERS RENDERING + CANDIDATE APPLICATION
+    // =========================================================================
+    let activeServiceFilter = 'all';
+
+    function filterServices(cat) {
+      activeServiceFilter = cat;
+      document.querySelectorAll('.service-tab').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'service-tab px-4 py-2 rounded-xl text-xs font-bold bg-emerald-900 text-white shadow-sm transition-all';
+        } else {
+          btn.className = 'service-tab px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-600 border border-slate-200 hover:border-emerald-400 transition-all';
+        }
+      });
+      renderPublicServices();
+    }
+
+    function renderPublicServices() {
+      const grid = document.getElementById('services-grid');
+      const filtered = activeServiceFilter === 'all' 
+        ? state.services 
+        : state.services.filter(s => s.category === activeServiceFilter);
+      const serviceSelect = document.getElementById('proposal-service');
+      if (serviceSelect.options.length === 1) {
+        serviceSelect.innerHTML += state.services.map(srv =>
+          `<option value="${srv.title}">${srv.title}</option>`
+        ).join('');
+      }
+
+      grid.innerHTML = filtered.map(srv => `
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-soft hover:shadow-lg hover:border-emerald-300 transition-all flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 group-hover:bg-emerald-600 group-hover:text-white transition-colors flex items-center justify-center">
+                <i data-lucide="${srv.icon}" class="w-5 h-5"></i>
+              </div>
+              <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">
+                ${srv.badge}
+              </span>
+            </div>
+            <h3 class="font-bold text-lg text-slate-900 leading-snug">${srv.title}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">${srv.description}</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 space-y-2">
+            ${srv.highlights.map(h => `
+              <div class="flex items-center gap-2 text-xs font-medium text-slate-700">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+                <span>${h}</span>
+              </div>
+            `).join('')}
+          </div>
+          <button type="button" onclick="requestService('${srv.id}')" class="mt-4 w-full py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-900 font-bold text-xs transition-colors flex items-center justify-center gap-2">
+            <span>Discuss this service</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function requestService(serviceId) {
+      const service = state.services.find(item => item.id === serviceId);
+      if (!service) return;
+      document.getElementById('proposal-service').value = service.title;
+      document.getElementById('project-proposal').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, character => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+      })[character]);
+    }
+
+    function submitProjectProposal(e) {
+      e.preventDefault();
+      const proposal = {
+        id: `PRJ-${String(state.projectProposals.length + 1).padStart(3, '0')}`,
+        name: document.getElementById('proposal-name').value.trim(),
+        company: document.getElementById('proposal-company').value.trim(),
+        email: document.getElementById('proposal-email').value.trim(),
+        phone: document.getElementById('proposal-phone').value.trim(),
+        location: document.getElementById('proposal-location').value.trim(),
+        service: document.getElementById('proposal-service').value,
+        details: document.getElementById('proposal-details').value.trim(),
+        date: new Date().toLocaleDateString()
+      };
+
+      state.projectProposals.unshift(proposal);
+      e.target.reset();
+      renderEmployerCenter();
+      lucide.createIcons();
+      showToast('Project proposal submitted', 'Thank you. The Nevi project team will review your request and follow up.');
+    }
+
+    function renderPublicJobs() {
+      const grid = document.getElementById('public-jobs-grid');
+      grid.innerHTML = state.jobs.map(job => {
+        const isIntern = job.type.toLowerCase().includes('intern');
+        return `
+          <div class="bg-slate-800/80 border border-slate-700/90 rounded-2xl p-6 flex flex-col justify-between hover:border-emerald-500/60 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full text-[11px] font-bold ${isIntern ? 'bg-sky-500/20 text-sky-300 border border-sky-400/30' : 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/30'}">
+                  ${job.type}
+                </span>
+                <span class="text-xs text-slate-400 font-medium">${job.department}</span>
+              </div>
+              <h3 class="font-bold text-lg text-white">${job.title}</h3>
+              <p class="text-xs text-emerald-300/90 flex items-center gap-1.5 mt-1.5">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                <span>${job.location}</span>
+              </p>
+              <p class="text-xs sm:text-sm text-slate-300 mt-3 leading-relaxed">${job.description}</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-700/80">
+              <button onclick="openApplyModal('${job.id}')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2">
+                <span>Apply for this ${isIntern ? 'Internship' : 'Role'}</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openApplyModal(jobId) {
+      const job = state.jobs.find(j => j.id === jobId);
+      if (!job) return;
+      document.getElementById('apply-job-id').value = job.id;
+      document.getElementById('modal-job-type').textContent = `${job.type} • ${job.department}`;
+      document.getElementById('modal-job-title').textContent = job.title;
+      
+      const modal = document.getElementById('apply-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeApplyModal() {
+      const modal = document.getElementById('apply-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitJobApplication(e) {
+      e.preventDefault();
+      const jobId = document.getElementById('apply-job-id').value;
+      const job = state.jobs.find(j => j.id === jobId);
+      
+      const newApp = {
+        id: 'APP-' + String(state.applicants.length + 1).padStart(2, '0'),
+        jobId: job.id,
+        jobTitle: job.title,
+        roleType: job.type,
+        department: job.department,
+        name: document.getElementById('apply-name').value.trim(),
+        email: document.getElementById('apply-email').value.trim(),
+        phone: document.getElementById('apply-phone').value.trim(),
+        address: document.getElementById('apply-address').value.trim(),
+        notes: document.getElementById('apply-notes').value.trim(),
+        status: 'Pending'
+      };
+
+      state.applicants.unshift(newApp);
+      e.target.reset();
+      closeApplyModal();
+      renderAll();
+
+      showToast(
+        'Application Submitted!',
+        `Thank you ${newApp.name}. Your application for ${job.title} is now live in the Employer & HR Command Center.`
+      );
+    }
+
+    // =========================================================================
+    // EMPLOYEE PORTAL: PAYROLL ACCOUNT VERIFICATION, EDITING, TASKS & PERMISSIONS
+    // =========================================================================
+    function getActiveEmployee() {
+      return state.employees.find(e => e.id === state.selectedEmployeeId) || state.employees[0];
+    }
+
+    function selectActiveEmployee(empId) {
+      state.selectedEmployeeId = empId;
+      toggleEditEmployeeForm(false);
+      renderEmployeePortal();
+    }
+
+    function toggleEditEmployeeForm(showForm) {
+      const viewEl = document.getElementById('emp-details-view');
+      const formEl = document.getElementById('emp-details-form');
+      const emp = getActiveEmployee();
+
+      if (showForm && emp) {
+        document.getElementById('edit-bank-name').value = emp.bankName;
+        document.getElementById('edit-account-number').value = emp.accountNumber;
+        document.getElementById('edit-account-holder').value = emp.accountHolder;
+        document.getElementById('edit-phone').value = emp.phone;
+        document.getElementById('edit-address').value = emp.address;
+
+        viewEl.classList.add('hidden');
+        formEl.classList.remove('hidden');
+      } else {
+        formEl.classList.add('hidden');
+        viewEl.classList.remove('hidden');
+      }
+    }
+
+    function saveEmployeeDetails(e) {
+      e.preventDefault();
+      const emp = getActiveEmployee();
+      if (!emp) return;
+
+      emp.bankName = document.getElementById('edit-bank-name').value.trim();
+      emp.accountNumber = document.getElementById('edit-account-number').value.trim();
+      emp.accountHolder = document.getElementById('edit-account-holder').value.trim();
+      emp.phone = document.getElementById('edit-phone').value.trim();
+      emp.address = document.getElementById('edit-address').value.trim();
+      emp.salaryVerified = true;
+
+      toggleEditEmployeeForm(false);
+      renderAll();
+
+      showToast(
+        'Payroll & Contact Details Updated',
+        `Your salary account (${emp.accountNumber}), phone number, and address have been saved and verified for payroll.`
+      );
+    }
+
+    function verifySalaryAccount() {
+      const emp = getActiveEmployee();
+      if (!emp) return;
+      emp.salaryVerified = true;
+      renderAll();
+      showToast(
+        'Salary Account Confirmed',
+        `Confirmed ${emp.bankName} (${emp.accountNumber}) is accurately written for ${emp.name}.`
+      );
+    }
+
+    function cycleTaskStatus(taskId) {
+      const task = state.tasks.find(t => t.id === taskId);
+      if (!task) return;
+      const order = ['Pending', 'In Progress', 'Completed'];
+      const nextIdx = (order.indexOf(task.status) + 1) % order.length;
+      task.status = order[nextIdx];
+      renderEmployeePortal();
+      showToast('Task Status Updated', `"${task.title}" marked as ${task.status}.`, 'info');
+    }
+
+    function submitPermissionRequest(e) {
+      e.preventDefault();
+      const emp = getActiveEmployee();
+      if (!emp) return;
+
+      const newPerm = {
+        id: 'PRM-' + String(state.permissions.length + 1).padStart(2, '0'),
+        employeeId: emp.id,
+        employeeName: emp.name,
+        type: document.getElementById('perm-type').value,
+        dates: document.getElementById('perm-dates').value.trim(),
+        reason: document.getElementById('perm-reason').value.trim(),
+        status: 'Pending'
+      };
+
+      state.permissions.unshift(newPerm);
+      e.target.reset();
+      renderAll();
+
+      showToast(
+        'Permission Request Sent',
+        `Your ${newPerm.type} request has been routed to Management for approval.`
+      );
+    }
+
+    function renderEmployeePortal() {
+      // Populate Employee Switcher Dropdown
+      const switcher = document.getElementById('employee-switcher');
+      switcher.innerHTML = state.employees.map(emp => `
+        <option value="${emp.id}" ${emp.id === state.selectedEmployeeId ? 'selected' : ''}>
+          ${emp.name} (${emp.role})
+        </option>
+      `).join('');
+
+      const emp = getActiveEmployee();
+      if (!emp) return;
+
+      // Header Info
+      const initials = emp.name.split(' ').map(n => n[0]).join('').slice(0, 2).toUpperCase();
+      document.getElementById('emp-avatar').textContent = initials;
+      document.getElementById('emp-header-name').textContent = emp.name;
+      document.getElementById('emp-header-role').textContent = `${emp.role} • ${emp.department}`;
+
+      // Salary Account & Contact View
+      document.getElementById('view-bank-name').textContent = emp.bankName;
+      document.getElementById('view-account-number').textContent = emp.accountNumber;
+      document.getElementById('view-account-holder').textContent = emp.accountHolder;
+      document.getElementById('view-phone').textContent = emp.phone;
+      document.getElementById('view-address').textContent = emp.address;
+
+      const statusPill = document.getElementById('salary-status-pill');
+      const verifyBtn = document.getElementById('btn-verify-salary');
+      if (emp.salaryVerified) {
+        statusPill.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-400/20 text-emerald-200 border border-emerald-300/40';
+        statusPill.textContent = '✓ Account Verified Accurate';
+        verifyBtn.classList.add('opacity-60');
+        verifyBtn.innerHTML = `<i data-lucide="check-circle-2" class="w-4 h-4"></i><span>Salary Account Verified</span>`;
+      } else {
+        statusPill.className = 'px-3 py-1 rounded-full text-xs font-bold bg-amber-400/20 text-amber-200 border border-amber-300/40';
+        statusPill.textContent = 'Action Required: Please Verify';
+        verifyBtn.classList.remove('opacity-60');
+        verifyBtn.innerHTML = `<i data-lucide="check-circle-2" class="w-4 h-4"></i><span>Confirm Salary Account is Accurate</span>`;
+      }
+
+      // Assigned Tasks for this Employee
+      const myTasks = state.tasks.filter(t => t.employeeId === emp.id);
+      document.getElementById('emp-task-count').textContent = `${myTasks.length} Task${myTasks.length === 1 ? '' : 's'}`;
+      const tasksList = document.getElementById('emp-tasks-list');
+
+      if (myTasks.length === 0) {
+        tasksList.innerHTML = `<p class="text-xs text-slate-500 py-4 text-center bg-slate-50 rounded-xl border border-dashed border-slate-200">No field tasks assigned yet.</p>`;
+      } else {
+        tasksList.innerHTML = myTasks.map(task => {
+          const statusStyle = task.status === 'Completed'
+            ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+            : (task.status === 'In Progress' ? 'bg-sky-100 text-sky-800 border-sky-200' : 'bg-amber-100 text-amber-800 border-amber-200');
+          const prioColor = task.priority === 'High' ? 'text-rose-600' : 'text-slate-500';
+
+          return `
+            <div class="p-4 rounded-xl border border-slate-200/90 hover:border-emerald-300 transition-all bg-slate-50/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="text-[11px] font-bold uppercase ${prioColor}">${task.priority} Priority</span>
+                  <span class="text-slate-300">&bull;</span>
+                  <span class="text-xs text-slate-500">Due: ${task.dueDate}</span>
+                </div>
+                <h4 class="font-bold text-sm text-slate-900 mt-0.5">${task.title}</h4>
+                <p class="text-xs text-slate-600 flex items-center gap-1 mt-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-600"></i>
+                  <span>Site: ${task.site}</span>
+                </p>
+              </div>
+              <button onclick="cycleTaskStatus('${task.id}')" title="Click to change status" class="px-3.5 py-1.5 rounded-lg border text-xs font-bold shrink-0 transition-transform active:scale-95 ${statusStyle}">
+                ${task.status} ↻
+              </button>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Permission Requests for this Employee
+      const myPerms = state.permissions.filter(p => p.employeeId === emp.id);
+      const permList = document.getElementById('emp-permissions-list');
+      if (myPerms.length === 0) {
+        permList.innerHTML = `<p class="text-xs text-slate-400 italic">No permission requests submitted yet.</p>`;
+      } else {
+        permList.innerHTML = myPerms.map(p => {
+          const badge = p.status === 'Approved'
+            ? 'bg-emerald-100 text-emerald-800'
+            : (p.status === 'Rejected' ? 'bg-rose-100 text-rose-800' : 'bg-amber-100 text-amber-800');
+          return `
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80 text-xs">
+              <div class="flex items-center justify-between font-bold text-slate-800">
+                <span>${p.type}</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] ${badge}">${p.status}</span>
+              </div>
+              <p class="text-slate-500 mt-0.5">${p.dates}</p>
+              <p class="text-slate-600 mt-1">${p.reason}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Company Announcements Feed
+      const annList = document.getElementById('emp-announcements-list');
+      annList.innerHTML = state.announcements.map(ann => {
+        const catBadge = ann.category === 'Urgent'
+          ? 'bg-rose-100 text-rose-800'
+          : (ann.category === 'HR & Payroll' ? 'bg-emerald-100 text-emerald-800' : 'bg-sky-100 text-sky-800');
+        return `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase ${catBadge}">${ann.category}</span>
+              <span class="text-[11px] text-slate-400">${ann.date}</span>
+            </div>
+            <h4 class="font-bold text-xs sm:text-sm text-slate-900">${ann.title}</h4>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">${ann.message}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // EMPLOYER & HR COMMAND CENTER: ANNOUNCEMENTS, TASKS, CAREERS, ENROLL/REJECT
+    // =========================================================================
+    function publishAnnouncement(e) {
+      e.preventDefault();
+      const newAnn = {
+        id: 'ANN-' + String(state.announcements.length + 1).padStart(2, '0'),
+        title: document.getElementById('ann-title').value.trim(),
+        category: document.getElementById('ann-category').value,
+        date: 'Dec 11, 2026 (Just now)',
+        message: document.getElementById('ann-message').value.trim()
+      };
+
+      state.announcements.unshift(newAnn);
+      e.target.reset();
+      renderAll();
+
+      showToast(
+        'Announcement Broadcasted',
+        `"${newAnn.title}" is now visible to all employees in their self-service portal.`
+      );
+    }
+
+    function assignNewTask(e) {
+      e.preventDefault();
+      const assigneeId = document.getElementById('task-assignee').value;
+      const emp = state.employees.find(x => x.id === assigneeId);
+
+      const newTask = {
+        id: 'TSK-' + String(state.tasks.length + 1).padStart(2, '0'),
+        employeeId: assigneeId,
+        title: document.getElementById('task-title').value.trim(),
+        site: document.getElementById('task-site').value.trim(),
+        dueDate: document.getElementById('task-due').value,
+        priority: document.getElementById('task-priority').value,
+        status: 'Pending'
+      };
+
+      state.tasks.unshift(newTask);
+      e.target.reset();
+      renderAll();
+
+      showToast(
+        'Technical Task Assigned',
+        `Dispatched "${newTask.title}" to ${emp ? emp.name : 'Worker'}.`
+      );
+    }
+
+    function publishJobOpening(e) {
+      e.preventDefault();
+      const newJob = {
+        id: 'JOB-' + String(state.jobs.length + 1).padStart(2, '0'),
+        title: document.getElementById('job-title').value.trim(),
+        type: document.getElementById('job-type').value,
+        department: document.getElementById('job-dept').value,
+        location: 'Kigali / Kamonyi Field Operations',
+        description: document.getElementById('job-desc').value.trim()
+      };
+
+      state.jobs.unshift(newJob);
+      e.target.reset();
+      renderAll();
+
+      showToast(
+        'Opportunity Published Live',
+        `"${newJob.title}" (${newJob.type}) is now live on the Public Careers Board.`
+      );
+    }
+
+    function enrollApplicant(appId) {
+      const app = state.applicants.find(a => a.id === appId);
+      if (!app || app.status === 'Enrolled') return;
+
+      app.status = 'Enrolled';
+
+      // Create a new active Employee record so they can immediately use the Employee Portal!
+      const newEmpId = 'EMP-' + (100 + state.employees.length + 1);
+      const newEmployee = {
+        id: newEmpId,
+        name: app.name,
+        role: app.roleType.includes('Intern') ? `${app.jobTitle} (Intern)` : app.jobTitle,
+        department: app.department,
+        phone: app.phone,
+        address: app.address,
+        bankName: 'Pending Setup (BK / MoMo)',
+        accountNumber: 'PENDING-VERIFY',
+        accountHolder: app.name,
+        salaryVerified: false
+      };
+
+      state.employees.push(newEmployee);
+      state.selectedEmployeeId = newEmpId;
+      renderAll();
+
+      showToast(
+        'Worker Enrolled & Onboarded!',
+        `${app.name} has been enrolled into ${app.department} and added to the Employee Portal for payroll account setup.`
+      );
+    }
+
+    function rejectApplicant(appId) {
+      const app = state.applicants.find(a => a.id === appId);
+      if (!app) return;
+      app.status = 'Rejected';
+      renderAll();
+      showToast('Application Rejected', `Marked ${app.name}'s application as Rejected.`, 'warning');
+    }
+
+    function decidePermission(permId, decision) {
+      const perm = state.permissions.find(p => p.id === permId);
+      if (!perm) return;
+      perm.status = decision;
+      renderAll();
+      showToast(
+        `Permission ${decision}`,
+        `${perm.employeeName}'s ${perm.type} request has been ${decision.toLowerCase()}.`,
+        decision === 'Approved' ? 'success' : 'warning'
+      );
+    }
+
+    function renderEmployerCenter() {
+      // KPI Stats
+      document.getElementById('stat-employees').textContent = state.employees.length;
+      const verifiedCount = state.employees.filter(e => e.salaryVerified).length;
+      document.getElementById('stat-verified').textContent = `${verifiedCount}/${state.employees.length}`;
+      document.getElementById('stat-applicants').textContent = state.applicants.length;
+      document.getElementById('stat-jobs').textContent = state.jobs.length;
+
+      // Populate Task Assignee Dropdown
+      const taskSelect = document.getElementById('task-assignee');
+      taskSelect.innerHTML = state.employees.map(emp => `
+        <option value="${emp.id}">${emp.name} — ${emp.department}</option>
+      `).join('');
+
+      // Populate Applicants Pipeline Table
+      const appTable = document.getElementById('admin-applicants-table');
+      appTable.innerHTML = state.applicants.map(app => {
+        const statusBadge = app.status === 'Enrolled'
+          ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+          : (app.status === 'Rejected' ? 'bg-rose-100 text-rose-800 border-rose-200' : 'bg-amber-100 text-amber-800 border-amber-200');
+
+        const actions = app.status === 'Pending'
+          ? `
+            <div class="flex items-center justify-end gap-2">
+              <button onclick="enrollApplicant('${app.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-sm transition-all">
+                Enroll Worker
+              </button>
+              <button onclick="rejectApplicant('${app.id}')" class="px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition-all">
+                Reject
+              </button>
+            </div>
+          `
+          : `<span class="text-xs font-semibold text-slate-400">Decision Recorded</span>`;
+
+        return `
+          <tr class="hover:bg-slate-50/80 transition-colors">
+            <td class="py-3.5 px-4">
+              <p class="font-bold text-slate-900">${app.name}</p>
+              <p class="text-xs text-slate-500">${app.email}</p>
+            </td>
+            <td class="py-3.5 px-4">
+              <p class="font-semibold text-slate-800 text-xs sm:text-sm">${app.jobTitle}</p>
+              <span class="inline-block mt-0.5 text-[11px] font-bold text-emerald-700">${app.roleType}</span>
+            </td>
+            <td class="py-3.5 px-4 text-xs text-slate-600">
+              <p class="font-medium text-slate-800">${app.phone}</p>
+              <p>${app.address}</p>
+            </td>
+            <td class="py-3.5 px-4 text-xs text-slate-600 max-w-xs">
+              ${app.notes}
+            </td>
+            <td class="py-3.5 px-4">
+              <span class="px-2.5 py-1 rounded-full border text-xs font-bold ${statusBadge}">
+                ${app.status}
+              </span>
+            </td>
+            <td class="py-3.5 px-4 text-right">
+              ${actions}
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      // Populate Employee Roster & Salary Account Audit Table
+      const empTable = document.getElementById('admin-employees-table');
+      empTable.innerHTML = state.employees.map(emp => `
+        <tr class="hover:bg-slate-50/80">
+          <td class="py-3 px-3">
+            <p class="font-bold text-slate-900">${emp.name}</p>
+            <p class="text-[11px] text-slate-500">${emp.role}</p>
+          </td>
+          <td class="py-3 px-3">
+            <p class="font-semibold text-slate-800 text-xs">${emp.bankName}</p>
+            <p class="font-mono text-xs text-emerald-800">${emp.accountNumber}</p>
+          </td>
+          <td class="py-3 px-3 text-xs text-slate-600">
+            <p>${emp.phone}</p>
+            <p class="text-[11px] text-slate-400">${emp.address}</p>
+          </td>
+          <td class="py-3 px-3">
+            ${emp.salaryVerified 
+              ? `<span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">Verified</span>`
+              : `<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[11px] font-bold">Unverified</span>`
+            }
+          </td>
+        </tr>
+      `).join('');
+
+      // Populate Permission Requests Approval Queue
+      const adminPerms = document.getElementById('admin-permissions-list');
+      adminPerms.innerHTML = state.permissions.map(p => {
+        const badge = p.status === 'Approved'
+          ? 'bg-emerald-100 text-emerald-800'
+          : (p.status === 'Rejected' ? 'bg-rose-100 text-rose-800' : 'bg-amber-100 text-amber-800');
+
+        return `
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/90 space-y-2">
+            <div class="flex items-center justify-between">
+              <div>
+                <p class="font-bold text-xs sm:text-sm text-slate-900">${p.employeeName}</p>
+                <p class="text-[11px] font-semibold text-emerald-700">${p.type} &bull; ${p.dates}</p>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${badge}">${p.status}</span>
+            </div>
+            <p class="text-xs text-slate-600">${p.reason}</p>
+            ${p.status === 'Pending' ? `
+              <div class="flex items-center gap-2 pt-1">
+                <button onclick="decidePermission('${p.id}', 'Approved')" class="px-3 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+                  Approve
+                </button>
+                <button onclick="decidePermission('${p.id}', 'Rejected')" class="px-3 py-1 rounded-lg bg-white hover:bg-rose-50 text-rose-700 border border-rose-200 text-xs font-bold">
+                  Reject
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      const proposalList = document.getElementById('admin-project-proposals');
+      if (state.projectProposals.length === 0) {
+        proposalList.innerHTML = `
+          <p class="sm:col-span-2 text-sm text-slate-500 py-6 text-center bg-slate-50 rounded-xl border border-dashed border-slate-200">
+            No client project proposals yet. New submissions will appear here.
+          </p>
+        `;
+      } else {
+        proposalList.innerHTML = state.projectProposals.map(proposal => `
+          <article class="p-4 rounded-xl border border-slate-200 bg-slate-50/70">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div>
+                <h3 class="font-bold text-sm text-slate-900">${escapeHtml(proposal.name)}</h3>
+                <p class="text-xs text-slate-500">${escapeHtml(proposal.company || 'Private client')}</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-teal-100 text-teal-800 text-[11px] font-bold">${escapeHtml(proposal.id)} · ${escapeHtml(proposal.date)}</span>
+            </div>
+            <p class="mt-3 text-xs font-bold text-emerald-800">${escapeHtml(proposal.service)}</p>
+            <p class="mt-1 text-xs text-slate-600">${escapeHtml(proposal.location)}</p>
+            <p class="mt-3 text-sm text-slate-700 whitespace-pre-wrap">${escapeHtml(proposal.details)}</p>
+            <div class="mt-3 pt-3 border-t border-slate-200 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600">
+              <span>${escapeHtml(proposal.email)}</span>
+              <span>${escapeHtml(proposal.phone)}</span>
+            </div>
+          </article>
+        `).join('');
+      }
+    }
+
+    // =========================================================================
+    // MASTER RENDER & INITIALIZATION
+    // =========================================================================
+    function renderAll() {
+      renderPublicServices();
+      renderPublicJobs();
+      renderEmployeePortal();
+      renderEmployerCenter();
+      lucide.createIcons();
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderAll();
+    });
+  </script>
+</body>
+</html>
